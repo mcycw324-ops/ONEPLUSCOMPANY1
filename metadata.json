@@ -1,0 +1,8 @@
+{
+  "name": "Style wear",
+  "description": "Community-driven streetwear and urban apparel storefront featuring curated drops, editorial journal stories, and interactive shopping bag.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

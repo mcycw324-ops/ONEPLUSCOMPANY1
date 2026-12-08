@@ -1,0 +1,583 @@
+<html lang="en" class="scroll-smooth"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style wear - Community-Driven Culture</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<style>
+body { font-family: 'Inter', sans-serif; }
+.hide-scrollbar::-webkit-scrollbar { display: none; }
+.hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+@keyframes marquee {
+0% { transform: translateX(0); }
+100% { transform: translateX(-50%); }
+}
+</style>
+</head>
+<body class="bg-white text-black antialiased selection:bg-black selection:text-white">
+
+    <!-- Top Bar -->
+    <div class="bg-black text-white text-xs py-2 px-4 flex justify-between items-center tracking-wide">
+        <div class="max-w-7xl mx-auto w-full flex justify-between items-center">
+            <div class="hidden sm:flex gap-6">
+                <a href="#contact" class="hover:text-gray-400 transition-colors">Contact</a>
+                <a href="#faq" class="hover:text-gray-400 transition-colors">FAQ</a>
+                <a href="#returns" class="hover:text-gray-400 transition-colors">Returns</a>
+                <a href="#support" class="hover:text-gray-400 transition-colors">Support</a>
+            </div>
+            <div class="flex gap-4 ml-auto">
+                <a href="#" class="hover:text-gray-400 transition-colors flex items-center gap-1"><iconify-icon icon="solar:global-linear" width="1.2em" height="1.2em"></iconify-icon> EN</a>
+                <a href="#" class="hover:text-gray-400 transition-colors">Login</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex justify-between items-center">
+            <a href="#home" class="text-3xl font-semibold tracking-tight uppercase">Style wear</a>
+            <div class="hidden md:flex gap-10 text-base font-medium">
+                <a href="#home" class="hover:text-gray-500 transition-colors">Home</a>
+                <a href="#collections" class="hover:text-gray-500 transition-colors">Collections</a>
+                <a href="#blog" class="hover:text-gray-500 transition-colors">Journal</a>
+                <a href="#contact" class="hover:text-gray-500 transition-colors">Contact</a>
+            </div>
+            <div class="flex gap-5 items-center">
+                <button class="hover:text-gray-500 transition-colors flex items-center"><iconify-icon icon="solar:magnifer-linear" width="1.5em" height="1.5em"></iconify-icon></button>
+                <button class="hover:text-gray-500 transition-colors relative flex items-center">
+                    <iconify-icon icon="solar:bag-3-linear" width="1.5em" height="1.5em"></iconify-icon>
+                    <span class="absolute -top-1 -right-1 bg-black text-white text-[0.6rem] w-3.5 h-3.5 rounded-full flex items-center justify-center">2</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Home Section: Hero (Creative Typography & No Images) -->
+        <section id="home" class="relative min-h-[85vh] bg-[#0a0a0a] flex items-center justify-center pt-20 pb-32 px-4 sm:px-6 lg:px-8 overflow-hidden">
+            <!-- Creative subtle background elements -->
+            <div class="absolute inset-0 bg-[linear-gradient(to_right,#ffffff0a_1px,transparent_1px),linear-gradient(to_bottom,#ffffff0a_1px,transparent_1px)] bg-[size:32px_32px]"></div>
+            <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 -z-10 h-[400px] w-[400px] rounded-full bg-white opacity-[0.03] blur-[100px]"></div>
+
+            <div class="relative z-10 max-w-7xl mx-auto w-full text-center flex flex-col items-center">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-white text-xs font-medium uppercase tracking-widest mb-8 backdrop-blur-sm">
+                    <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span> Movement Started
+                </div>
+
+                <h1 class="text-6xl sm:text-8xl lg:text-[9rem] font-semibold tracking-tighter uppercase mb-6 text-white leading-[0.85]">
+                    Community<br>
+                    <span class="text-transparent [-webkit-text-stroke:1px_white] sm:[-webkit-text-stroke:2px_white] opacity-60 hover:opacity-100 transition-opacity duration-500 cursor-default">Culture</span>
+                </h1>
+
+                <p class="text-lg md:text-xl text-gray-400 mb-10 font-normal leading-relaxed max-w-2xl mx-auto">
+                    More than just a brand, we're a movement—connecting creatives, leaders, and trendsetters who define the streets without saying a word.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4 items-center justify-center w-full">
+                    <a href="#collections" class="inline-flex items-center justify-center gap-3 bg-white text-black px-8 py-4 rounded-full font-medium hover:bg-gray-200 transition-all hover:gap-5 w-full sm:w-auto">
+                        Shop now <iconify-icon icon="solar:arrow-right-linear" width="1.2em" height="1.2em"></iconify-icon>
+                    </a>
+                    <a href="#blog" class="inline-flex items-center justify-center gap-3 bg-transparent text-white border border-white/20 px-8 py-4 rounded-full font-medium hover:bg-white/10 transition-all w-full sm:w-auto">
+                        Read manifesto
+                    </a>
+                </div>
+            </div>
+
+            <!-- Marquee Ticker at bottom -->
+            <div class="absolute bottom-0 left-0 w-full overflow-hidden border-t border-white/10 bg-[#0a0a0a] py-4">
+                <div class="flex w-max animate-[marquee_20s_linear_infinite]">
+                    <div class="flex gap-16 px-8 items-center">
+                        <span class="text-xs font-medium tracking-widest uppercase text-white/50 flex items-center gap-3"><iconify-icon icon="solar:star-fall-linear" width="1.2em"></iconify-icon> Define The Streets</span>
+                        <span class="text-xs font-medium tracking-widest uppercase text-white/50 flex items-center gap-3"><iconify-icon icon="solar:star-fall-linear" width="1.2em"></iconify-icon> Break The Mold</span>
+                        <span class="text-xs font-medium tracking-widest uppercase text-white/50 flex items-center gap-3"><iconify-icon icon="solar:star-fall-linear" width="1.2em"></iconify-icon> Pure Aesthetics</span>
+                        <span class="text-xs font-medium tracking-widest uppercase text-white/50 flex items-center gap-3"><iconify-icon icon="solar:star-fall-linear" width="1.2em"></iconify-icon> Raw Expression</span>
+                    </div>
+                    <div class="flex gap-16 px-8 items-center">
+                        <span class="text-xs font-medium tracking-widest uppercase text-white/50 flex items-center gap-3"><iconify-icon icon="solar:star-fall-linear" width="1.2em"></iconify-icon> Define The Streets</span>
+                        <span class="text-xs font-medium tracking-widest uppercase text-white/50 flex items-center gap-3"><iconify-icon icon="solar:star-fall-linear" width="1.2em"></iconify-icon> Break The Mold</span>
+                        <span class="text-xs font-medium tracking-widest uppercase text-white/50 flex items-center gap-3"><iconify-icon icon="solar:star-fall-linear" width="1.2em"></iconify-icon> Pure Aesthetics</span>
+                        <span class="text-xs font-medium tracking-widest uppercase text-white/50 flex items-center gap-3"><iconify-icon icon="solar:star-fall-linear" width="1.2em"></iconify-icon> Raw Expression</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Home Section: New Drops -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                <div class="max-w-xl">
+                    <h2 class="text-3xl md:text-4xl font-semibold tracking-tight uppercase mb-4">New Drops</h2>
+                    <p class="text-lg text-gray-500">Stand out with our latest collection—bold designs, premium fabrics, and street-ready fits. Once they're gone, they're gone.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <a href="#collections" class="group block">
+                    <div class="relative aspect-[3/4] overflow-hidden bg-gray-100 mb-5 rounded-sm">
+                        <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/4734259a-bad7-422f-981e-ce01e79184f2_1600w.jpg" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Shadow Drip Hoodie">
+                        <div class="absolute top-4 left-4 bg-black text-white text-xs px-3 py-1 rounded-full uppercase tracking-wider">New</div>
+                    </div>
+                    <h3 class="text-xl font-semibold tracking-tight uppercase mb-1">Shadow Drip</h3>
+                    <p class="text-base text-gray-500 mb-3 line-clamp-1">A sleek, minimalist hoodie with dark tones.</p>
+                    <div class="flex items-center gap-3 text-lg">
+                        <span class="font-medium">$89</span>
+                        <span class="text-gray-400 line-through text-base">$129</span>
+                    </div>
+                </a>
+                <a href="#collections" class="group block">
+                    <div class="relative aspect-[3/4] overflow-hidden bg-gray-100 mb-5 rounded-sm">
+                        <img src="https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?auto=format&amp;fit=crop&amp;q=80&amp;w=800" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Urban Phantom">
+                        <div class="absolute top-4 left-4 bg-black text-white text-xs px-3 py-1 rounded-full uppercase tracking-wider">New</div>
+                    </div>
+                    <h3 class="text-xl font-semibold tracking-tight uppercase mb-1">Urban Phantom</h3>
+                    <p class="text-base text-gray-500 mb-3 line-clamp-1">Oversized hoodie with edgy graphics.</p>
+                    <div class="flex items-center gap-3 text-lg">
+                        <span class="font-medium">$89</span>
+                        <span class="text-gray-400 line-through text-base">$129</span>
+                    </div>
+                </a>
+                <a href="#collections" class="group block">
+                    <div class="relative aspect-[3/4] overflow-hidden bg-gray-100 mb-5 rounded-sm">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;q=80&amp;w=800" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Neon Rebellion">
+                        <div class="absolute top-4 left-4 bg-black text-white text-xs px-3 py-1 rounded-full uppercase tracking-wider">New</div>
+                    </div>
+                    <h3 class="text-xl font-semibold tracking-tight uppercase mb-1">Neon Rebellion</h3>
+                    <p class="text-base text-gray-500 mb-3 line-clamp-1">A statement piece with vibrant influences.</p>
+                    <div class="flex items-center gap-3 text-lg">
+                        <span class="font-medium">$89</span>
+                        <span class="text-gray-400 line-through text-base">$129</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Home Section: Wear The Movement -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 border-t border-gray-100">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+                <div>
+                    <p class="text-base text-gray-500 uppercase tracking-widest mb-4">Streetwear with a Story</p>
+                    <h2 class="text-4xl md:text-6xl font-semibold tracking-tight uppercase mb-8 leading-[0.95]">Wear the<br>Movement,<br>Break the<br>Mold.</h2>
+                    <p class="text-lg text-gray-500 mb-6 leading-relaxed">Born from the pulse of the streets, our brand is a tribute to the rebels, the dreamers, and the rule-breakers who shape the culture. Inspired by the raw energy of city life.</p>
+                    <p class="text-lg text-gray-500 leading-relaxed">Every stitch, every design, and every drop is a reflection of the movement, blending bold graphics, oversized silhouettes, and urban edge.</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold tracking-tight uppercase mb-8">Featured Drops: Stand Out, Stay Ahead</h3>
+                    <div class="grid grid-cols-3 gap-4">
+                        <div class="group relative aspect-[1/2] overflow-hidden rounded-sm cursor-pointer">
+                            <img src="https://images.unsplash.com/photo-1503342394128-c104d54dba01?auto=format&amp;fit=crop&amp;q=80&amp;w=600" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-90 group-hover:opacity-100" alt="Sleek Phone Case">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-4">
+                                <span class="text-white font-medium uppercase tracking-wider text-xs">Essential Fits</span>
+                            </div>
+                        </div>
+                        <div class="group relative aspect-[1/2] overflow-hidden rounded-sm cursor-pointer">
+                            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/c543a9e1-f226-4ced-80b0-feb8445a75b9_1600w.jpg" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-90 group-hover:opacity-100" alt="Spring Jacket">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-4">
+                                <span class="text-white font-medium uppercase tracking-wider text-xs">Outerwear</span>
+                            </div>
+                        </div>
+                        <div class="group relative aspect-[1/2] overflow-hidden rounded-sm cursor-pointer">
+                            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&amp;fit=crop&amp;q=80&amp;w=600" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-90 group-hover:opacity-100" alt="Summer Cap">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-4">
+                                <span class="text-white font-medium uppercase tracking-wider text-xs">Accessories</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Home Section: Nightfall Feature (Dark) -->
+        <section class="bg-[#111111] text-white py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <div class="order-2 lg:order-1">
+                        <h2 class="text-4xl md:text-6xl font-semibold tracking-tight uppercase mb-6 leading-none">Nightfall<br>Oversized<br>Hoodie</h2>
+                        <p class="text-lg text-gray-400 mb-8 max-w-md leading-relaxed">A heavyweight, ultra-soft hoodie designed for comfort and style. Featuring a relaxed fit, subtle embroidered detailing, and a faded wash for that perfect worn-in look. Street-ready and built to stand out.</p>
+                        <div class="flex items-center gap-4 mb-10">
+                            <span class="text-2xl font-semibold">$89</span>
+                            <span class="text-gray-500 line-through text-lg">$129</span>
+                        </div>
+                        <a href="#collections" class="inline-flex items-center gap-3 bg-white text-black px-8 py-4 rounded-full font-medium hover:bg-gray-200 transition-all">
+                            Shop Item <iconify-icon icon="solar:arrow-right-linear" width="1.2em" height="1.2em"></iconify-icon>
+                        </a>
+                    </div>
+                    <div class="order-1 lg:order-2 space-y-4">
+                        <div class="aspect-[4/5] overflow-hidden rounded-sm bg-gray-900">
+                            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&amp;fit=crop&amp;q=80&amp;w=1000" class="w-full h-full object-cover" alt="Nightfall Hoodie Main">
+                        </div>
+                        <div class="grid grid-cols-4 gap-4">
+                            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/5bab247f-35d9-400d-a82b-fd87cfe913d2_1600w.webp" class="aspect-square object-cover rounded-sm cursor-pointer hover:opacity-75 transition-opacity" alt="Detail 1">
+                            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/30104e3c-5eea-4b93-93e9-5313698a7156_1600w.webp" class="aspect-square object-cover rounded-sm cursor-pointer hover:opacity-75 transition-opacity" alt="Detail 2">
+                            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/917d6f93-fb36-439a-8c48-884b67b35381_1600w.jpg" class="aspect-square object-cover rounded-sm cursor-pointer hover:opacity-75 transition-opacity" alt="Detail 3">
+                            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/4734259a-bad7-422f-981e-ce01e79184f2_1600w.jpg" class="aspect-square object-cover rounded-sm cursor-pointer hover:opacity-75 transition-opacity" alt="Detail 4">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Home Section: Banners -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 space-y-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-gray-100 rounded-2xl overflow-hidden relative group aspect-square md:aspect-auto md:h-[600px]">
+                    <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/c543a9e1-f226-4ced-80b0-feb8445a75b9_1600w.jpg" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" alt="Quick Ship">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-10 text-white">
+                        <h3 class="text-3xl font-semibold tracking-tight uppercase mb-3">Elevate Your Street Game</h3>
+                        <p class="text-lg text-gray-300 mb-6 max-w-sm">From bold graphics to everyday essentials, explore our latest drops.</p>
+                        <a href="#collections" class="inline-flex items-center gap-2 text-white font-medium hover:gap-4 transition-all w-fit">
+                            Shop collections <iconify-icon icon="solar:arrow-right-linear" width="1.2em" height="1.2em"></iconify-icon>
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-[#8B2C21] rounded-2xl overflow-hidden relative group aspect-square md:aspect-auto md:h-[600px]">
+                    <img src="https://images.unsplash.com/photo-1511556532299-8f662fc26c06?auto=format&amp;fit=crop&amp;q=80&amp;w=1000" class="w-full h-full object-cover mix-blend-multiply opacity-80 transition-transform duration-1000 group-hover:scale-105" alt="Join Movement">
+                    <div class="absolute inset-0 flex flex-col justify-center p-10 text-white z-10">
+                        <h3 class="text-5xl font-semibold tracking-tight uppercase mb-6 leading-none">Join the<br>Movement.<br>Wear the<br>Future.</h3>
+                        <a href="#collections" class="inline-flex items-center gap-2 bg-white text-black px-6 py-3 rounded-full font-medium hover:bg-gray-200 transition-colors w-fit">
+                            Shop now <iconify-icon icon="solar:arrow-right-linear" width="1.2em" height="1.2em"></iconify-icon>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Home Section: Why Shop With Us -->
+        <section class="border-y border-gray-100 bg-gray-50 py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div class="flex flex-col items-center">
+                        <iconify-icon icon="solar:box-linear" width="2.5em" height="2.5em" class="mb-4 text-black"></iconify-icon>
+                        <h4 class="text-lg font-semibold tracking-tight uppercase mb-2">Free Delivery</h4>
+                        <p class="text-base text-gray-500">On all orders over $150</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <iconify-icon icon="solar:shield-check-linear" width="2.5em" height="2.5em" class="mb-4 text-black"></iconify-icon>
+                        <h4 class="text-lg font-semibold tracking-tight uppercase mb-2">100% Secure</h4>
+                        <p class="text-base text-gray-500">Encrypted payments</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <iconify-icon icon="solar:refresh-linear" width="2.5em" height="2.5em" class="mb-4 text-black"></iconify-icon>
+                        <h4 class="text-lg font-semibold tracking-tight uppercase mb-2">30 Days Return</h4>
+                        <p class="text-base text-gray-500">Hassle-free returns</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <iconify-icon icon="solar:headphones-round-linear" width="2.5em" height="2.5em" class="mb-4 text-black"></iconify-icon>
+                        <h4 class="text-lg font-semibold tracking-tight uppercase mb-2">24/7 Support</h4>
+                        <p class="text-base text-gray-500">Always here to help</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Collections Section -->
+        <section id="collections" class="py-24 bg-white scroll-mt-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-semibold tracking-tight uppercase mb-4">Complete Collection</h2>
+                    <p class="text-lg text-gray-500 max-w-2xl mx-auto">Explore our 8 core categories. Premium streetwear designed for the modern landscape.</p>
+                </div>
+
+                <!-- 8 Categories Navigation -->
+                <div class="flex overflow-x-auto hide-scrollbar gap-4 mb-12 pb-4 justify-start md:justify-center">
+                    <button class="px-6 py-2.5 bg-black text-white rounded-full text-base font-medium whitespace-nowrap">All Items</button>
+                    <button class="px-6 py-2.5 bg-gray-100 text-black hover:bg-gray-200 rounded-full text-base font-medium whitespace-nowrap transition-colors">Hoodies</button>
+                    <button class="px-6 py-2.5 bg-gray-100 text-black hover:bg-gray-200 rounded-full text-base font-medium whitespace-nowrap transition-colors">Tees</button>
+                    <button class="px-6 py-2.5 bg-gray-100 text-black hover:bg-gray-200 rounded-full text-base font-medium whitespace-nowrap transition-colors">Outerwear</button>
+                    <button class="px-6 py-2.5 bg-gray-100 text-black hover:bg-gray-200 rounded-full text-base font-medium whitespace-nowrap transition-colors">Bottoms</button>
+                    <button class="px-6 py-2.5 bg-gray-100 text-black hover:bg-gray-200 rounded-full text-base font-medium whitespace-nowrap transition-colors">Accessories</button>
+                    <button class="px-6 py-2.5 bg-gray-100 text-black hover:bg-gray-200 rounded-full text-base font-medium whitespace-nowrap transition-colors">Headwear</button>
+                    <button class="px-6 py-2.5 bg-gray-100 text-black hover:bg-gray-200 rounded-full text-base font-medium whitespace-nowrap transition-colors">Footwear</button>
+                </div>
+
+                <!-- 16 Product Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-12">
+                    <!-- Product 1 -->
+                    <a href="#" class="group">
+                        <div class="aspect-[3/4] bg-gray-100 rounded-sm overflow-hidden mb-4 relative">
+                            <img src="https://images.unsplash.com/photo-1527010154944-f2241763d806?auto=format&amp;fit=crop&amp;q=80&amp;w=600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Product 1">
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight uppercase mb-1">Essential Puffer</h3>
+                        <p class="text-base text-gray-500 mb-2">Outerwear</p>
+                        <p class="text-lg font-medium">$180</p>
+                    </a>
+                    <!-- Product 2 -->
+                    <a href="#" class="group">
+                        <div class="aspect-[3/4] bg-gray-100 rounded-sm overflow-hidden mb-4 relative">
+                            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/5bab247f-35d9-400d-a82b-fd87cfe913d2_1600w.webp" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Product 2">
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight uppercase mb-1">Tactical Cargo</h3>
+                        <p class="text-base text-gray-500 mb-2">Bottoms</p>
+                        <p class="text-lg font-medium">$110</p>
+                    </a>
+                    <!-- Product 3 -->
+                    <a href="#" class="group">
+                        <div class="aspect-[3/4] bg-gray-100 rounded-sm overflow-hidden mb-4 relative">
+                            <img src="https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?auto=format&amp;fit=crop&amp;q=80&amp;w=600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Product 3">
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight uppercase mb-1">Graphic Oversize Tee</h3>
+                        <p class="text-base text-gray-500 mb-2">Tees</p>
+                        <p class="text-lg font-medium">$45</p>
+                    </a>
+                    <!-- Product 4 -->
+                    <a href="#" class="group">
+                        <div class="aspect-[3/4] bg-gray-100 rounded-sm overflow-hidden mb-4 relative">
+                            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/30104e3c-5eea-4b93-93e9-5313698a7156_1600w.webp" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Product 4">
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight uppercase mb-1">Distressed Denim</h3>
+                        <p class="text-base text-gray-500 mb-2">Bottoms</p>
+                        <p class="text-lg font-medium">$95</p>
+                    </a>
+                    <!-- Product 5 -->
+                    <a href="#" class="group">
+                        <div class="aspect-[3/4] bg-gray-100 rounded-sm overflow-hidden mb-4 relative">
+                            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/917d6f93-fb36-439a-8c48-884b67b35381_1600w.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Product 5">
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight uppercase mb-1">Utility Vest</h3>
+                        <p class="text-base text-gray-500 mb-2">Outerwear</p>
+                        <p class="text-lg font-medium">$130</p>
+                    </a>
+                    <!-- Product 6 -->
+                    <a href="#" class="group">
+                        <div class="aspect-[3/4] bg-gray-100 rounded-sm overflow-hidden mb-4 relative">
+                            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/4734259a-bad7-422f-981e-ce01e79184f2_1600w.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Product 6">
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight uppercase mb-1">Signature Beanie</h3>
+                        <p class="text-base text-gray-500 mb-2">Headwear</p>
+                        <p class="text-lg font-medium">$30</p>
+                    </a>
+                    <!-- Product 7 -->
+                    <a href="#" class="group">
+                        <div class="aspect-[3/4] bg-gray-100 rounded-sm overflow-hidden mb-4 relative">
+                            <img src="https://images.unsplash.com/photo-1512316609839-ce289d3eba0a?auto=format&amp;fit=crop&amp;q=80&amp;w=600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Product 7">
+                            <div class="absolute top-3 left-3 bg-white text-black text-xs px-2 py-1 rounded-sm uppercase tracking-widest font-medium">Sale</div>
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight uppercase mb-1">Retro Runners</h3>
+                        <p class="text-base text-gray-500 mb-2">Footwear</p>
+                        <div class="flex gap-2 items-center">
+                            <p class="text-lg font-medium text-red-600">$120</p>
+                            <p class="text-base text-gray-400 line-through">$160</p>
+                        </div>
+                    </a>
+                    <!-- Product 8 -->
+                    <a href="#" class="group">
+                        <div class="aspect-[3/4] bg-gray-100 rounded-sm overflow-hidden mb-4 relative">
+                            <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&amp;fit=crop&amp;q=80&amp;w=600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Product 8">
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight uppercase mb-1">Heavyweight Zip</h3>
+                        <p class="text-base text-gray-500 mb-2">Hoodies</p>
+                        <p class="text-lg font-medium">$105</p>
+                    </a>
+                    <!-- Product 9 -->
+                    <a href="#" class="group">
+                        <div class="aspect-[3/4] bg-gray-100 rounded-sm overflow-hidden mb-4 relative">
+                            <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&amp;fit=crop&amp;q=80&amp;w=600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Product 9">
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight uppercase mb-1">Canvas Tote</h3>
+                        <p class="text-base text-gray-500 mb-2">Accessories</p>
+                        <p class="text-lg font-medium">$55</p>
+                    </a>
+                    <!-- Product 10 -->
+                    <a href="#" class="group">
+                        <div class="aspect-[3/4] bg-gray-100 rounded-sm overflow-hidden mb-4 relative">
+                            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&amp;fit=crop&amp;q=80&amp;w=600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Product 10">
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight uppercase mb-1">Basic Longsleeve</h3>
+                        <p class="text-base text-gray-500 mb-2">Tees</p>
+                        <p class="text-lg font-medium">$40</p>
+                    </a>
+                    <!-- Product 11 -->
+                    <a href="#" class="group">
+                        <div class="aspect-[3/4] bg-gray-100 rounded-sm overflow-hidden mb-4 relative">
+                            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/c543a9e1-f226-4ced-80b0-feb8445a75b9_1600w.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Product 11">
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight uppercase mb-1">Nylon Track Pants</h3>
+                        <p class="text-base text-gray-500 mb-2">Bottoms</p>
+                        <p class="text-lg font-medium">$85</p>
+                    </a>
+                    <!-- Product 12 -->
+                    <a href="#" class="group">
+                        <div class="aspect-[3/4] bg-gray-100 rounded-sm overflow-hidden mb-4 relative">
+                            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/5bab247f-35d9-400d-a82b-fd87cfe913d2_1600w.webp" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Product 12">
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight uppercase mb-1">Logo Cap</h3>
+                        <p class="text-base text-gray-500 mb-2">Headwear</p>
+                        <p class="text-lg font-medium">$35</p>
+                    </a>
+                    <!-- Product 13 -->
+                    <a href="#" class="group">
+                        <div class="aspect-[3/4] bg-gray-100 rounded-sm overflow-hidden mb-4 relative">
+                            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/30104e3c-5eea-4b93-93e9-5313698a7156_1600w.webp" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Product 13">
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight uppercase mb-1">Chunky Sneakers</h3>
+                        <p class="text-base text-gray-500 mb-2">Footwear</p>
+                        <p class="text-lg font-medium">$145</p>
+                    </a>
+                    <!-- Product 14 -->
+                    <a href="#" class="group">
+                        <div class="aspect-[3/4] bg-gray-100 rounded-sm overflow-hidden mb-4 relative">
+                            <img src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?auto=format&amp;fit=crop&amp;q=80&amp;w=600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Product 14">
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight uppercase mb-1">Windbreaker</h3>
+                        <p class="text-base text-gray-500 mb-2">Outerwear</p>
+                        <p class="text-lg font-medium">$115</p>
+                    </a>
+                    <!-- Product 15 -->
+                    <a href="#" class="group">
+                        <div class="aspect-[3/4] bg-gray-100 rounded-sm overflow-hidden mb-4 relative">
+                            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/917d6f93-fb36-439a-8c48-884b67b35381_1600w.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Product 15">
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight uppercase mb-1">Crossbody Bag</h3>
+                        <p class="text-base text-gray-500 mb-2">Accessories</p>
+                        <p class="text-lg font-medium">$65</p>
+                    </a>
+                    <!-- Product 16 -->
+                    <a href="#" class="group">
+                        <div class="aspect-[3/4] bg-gray-100 rounded-sm overflow-hidden mb-4 relative">
+                            <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&amp;fit=crop&amp;q=80&amp;w=600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Product 16">
+                        </div>
+                        <h3 class="text-base font-semibold tracking-tight uppercase mb-1">Washed Sweatpants</h3>
+                        <p class="text-base text-gray-500 mb-2">Bottoms</p>
+                        <p class="text-lg font-medium">$75</p>
+                    </a>
+                </div>
+                
+                <div class="mt-16 flex justify-center">
+                    <button class="border border-black text-black px-10 py-4 rounded-full font-medium hover:bg-black hover:text-white transition-colors">Load More</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="py-24 bg-gray-50 border-t border-gray-100 scroll-mt-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-end mb-12">
+                    <div>
+                        <h2 class="text-3xl font-semibold tracking-tight uppercase mb-2">The Journal</h2>
+                        <p class="text-lg text-gray-500">Stories from the streets, design processes, and culture.</p>
+                    </div>
+                    <a href="#" class="hidden md:inline-flex items-center gap-2 font-medium hover:text-gray-600 transition-colors">View all <iconify-icon icon="solar:arrow-right-linear" width="1.2em" height="1.2em"></iconify-icon></a>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <article class="group cursor-pointer">
+                        <div class="aspect-[16/10] overflow-hidden rounded-sm mb-6 bg-gray-200">
+                            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/4734259a-bad7-422f-981e-ce01e79184f2_1600w.jpg" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Blog 1">
+                        </div>
+                        <div class="flex gap-4 items-center text-xs text-gray-500 uppercase tracking-widest mb-3">
+                            <span>Culture</span>
+                            <span class="w-1 h-1 bg-gray-300 rounded-full"></span>
+                            <span>Oct 12, 2023</span>
+                        </div>
+                        <h3 class="text-2xl font-semibold tracking-tight mb-3 group-hover:underline decoration-2 underline-offset-4">The Evolution of Oversized Silhouettes</h3>
+                        <p class="text-base text-gray-600 line-clamp-2">How baggy clothing transformed from a counter-culture statement to a mainstream high-fashion staple.</p>
+                    </article>
+                    <article class="group cursor-pointer">
+                        <div class="aspect-[16/10] overflow-hidden rounded-sm mb-6 bg-gray-200">
+                            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&amp;fit=crop&amp;q=80&amp;w=800" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Blog 2">
+                        </div>
+                        <div class="flex gap-4 items-center text-xs text-gray-500 uppercase tracking-widest mb-3">
+                            <span>Design</span>
+                            <span class="w-1 h-1 bg-gray-300 rounded-full"></span>
+                            <span>Sep 28, 2023</span>
+                        </div>
+                        <h3 class="text-2xl font-semibold tracking-tight mb-3 group-hover:underline decoration-2 underline-offset-4">Behind the Seams: The Nightfall Collection</h3>
+                        <p class="text-base text-gray-600 line-clamp-2">An exclusive look into our design studio and the inspiration behind our darkest collection yet.</p>
+                    </article>
+                    <article class="group cursor-pointer">
+                        <div class="aspect-[16/10] overflow-hidden rounded-sm mb-6 bg-gray-200">
+                            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/c543a9e1-f226-4ced-80b0-feb8445a75b9_1600w.jpg" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" alt="Blog 3">
+                        </div>
+                        <div class="flex gap-4 items-center text-xs text-gray-500 uppercase tracking-widest mb-3">
+                            <span>Events</span>
+                            <span class="w-1 h-1 bg-gray-300 rounded-full"></span>
+                            <span>Sep 15, 2023</span>
+                        </div>
+                        <h3 class="text-2xl font-semibold tracking-tight mb-3 group-hover:underline decoration-2 underline-offset-4">Pop-Up Store Recap: Tokyo Edition</h3>
+                        <p class="text-base text-gray-600 line-clamp-2">A visual diary of our chaotic, beautiful 48-hour pop-up event in the heart of Harajuku.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 bg-white scroll-mt-20 border-t border-gray-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                    <div>
+                        <div class="aspect-square bg-gray-100 rounded-2xl overflow-hidden">
+                            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/5bab247f-35d9-400d-a82b-fd87cfe913d2_1600w.webp" class="w-full h-full object-cover" alt="Studio Office">
+                        </div>
+                    </div>
+                    <div class="flex flex-col justify-center">
+                        <h2 class="text-4xl font-semibold tracking-tight uppercase mb-6">Get in Touch</h2>
+                        <p class="text-lg text-gray-500 mb-10">Have a question about an order, want to collaborate, or just drop a line? We're listening.</p>
+                        
+                        <form class="space-y-6">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2 uppercase tracking-wide">First Name</label>
+                                    <input type="text" class="w-full border-b border-gray-300 py-3 bg-transparent focus:outline-none focus:border-black transition-colors text-lg" placeholder="John">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2 uppercase tracking-wide">Last Name</label>
+                                    <input type="text" class="w-full border-b border-gray-300 py-3 bg-transparent focus:outline-none focus:border-black transition-colors text-lg" placeholder="Doe">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2 uppercase tracking-wide">Email</label>
+                                <input type="email" class="w-full border-b border-gray-300 py-3 bg-transparent focus:outline-none focus:border-black transition-colors text-lg" placeholder="john@example.com">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2 uppercase tracking-wide">Message</label>
+                                <textarea rows="4" class="w-full border-b border-gray-300 py-3 bg-transparent focus:outline-none focus:border-black transition-colors resize-none text-lg" placeholder="How can we help?"></textarea>
+                            </div>
+                            <button type="button" class="w-full bg-black text-white py-4 rounded-full font-medium text-lg hover:bg-gray-800 transition-colors mt-4">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-16 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="#home" class="text-3xl font-semibold tracking-tight uppercase inline-block mb-6">Style wear</a>
+                    <p class="text-base text-gray-400 max-w-sm mb-8">Defining the streets since 2023. Premium quality, community-driven culture.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center hover:bg-white hover:text-black transition-all"><iconify-icon icon="mdi:instagram" width="1.2em" height="1.2em"></iconify-icon></a>
+                        <a href="#" class="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center hover:bg-white hover:text-black transition-all"><iconify-icon icon="mdi:twitter" width="1.2em" height="1.2em"></iconify-icon></a>
+                        <a href="#" class="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center hover:bg-white hover:text-black transition-all"><iconify-icon icon="mdi:youtube" width="1.2em" height="1.2em"></iconify-icon></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-base font-semibold tracking-tight uppercase mb-6">Shop</h4>
+                    <ul class="space-y-4 text-base text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">All Collections</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">New Arrivals</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Best Sellers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Sale</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-base font-semibold tracking-tight uppercase mb-6">Support</h4>
+                    <ul class="space-y-4 text-base text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Shipping &amp; Returns</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">FAQ</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500 gap-4">
+                <p>© 2023 Style wear. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+</body></html>
